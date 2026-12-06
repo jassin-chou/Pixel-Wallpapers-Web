@@ -10,34 +10,34 @@
 <meta property="og:image" content="previews/KyotoStreets.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%231b1838'/%3E%3Crect x='1' y='1' width='2' height='2' fill='%23ffc460'/%3E%3Crect x='0' y='6' width='8' height='2' fill='%23ff9ab8'/%3E%3Crect x='4' y='3' width='3' height='3' fill='%237ff0c8'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#0e0c22;--bg2:#17143a;--card:#1b1840;--edge:#2f2a66;--ink:#fff4dc;--dim:#b9b0d6;--accent:#ffc460;--pink:#ff9ab8;--mint:#7ff0c8;--px:3px}
+:root{--bg:#ffffff;--card:#ffffff;--edge:#1a1530;--ink:#1a1530;--dim:#625c7e;--accent:#ffc460;--pink:#e0457b;--mint:#7ff0c8;--soft:#f3f0fb;--px:3px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.6;
-  background-image:radial-gradient(1px 1px at 20px 30px,#ffffff55 50%,transparent 51%),radial-gradient(1px 1px at 120px 80px,#ffffff33 50%,transparent 51%),radial-gradient(1px 1px at 200px 10px,#ffffff44 50%,transparent 51%);background-size:240px 120px}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.6}
 .px{font-family:"Cubic11",monospace;letter-spacing:.02em}
 a{color:inherit}
 img{image-rendering:auto}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 
 /* pixel box */
-.pbox{background:var(--card);box-shadow:0 calc(var(--px)*-1) 0 0 var(--edge),0 var(--px) 0 0 var(--edge),calc(var(--px)*-1) 0 0 0 var(--edge),var(--px) 0 0 0 var(--edge),0 calc(var(--px)*2) 0 0 #00000066}
+.pbox{background:var(--card);color:var(--ink);box-shadow:0 calc(var(--px)*-1) 0 0 var(--edge),0 var(--px) 0 0 var(--edge),calc(var(--px)*-1) 0 0 0 var(--edge),var(--px) 0 0 0 var(--edge),0 calc(var(--px)*2) 0 0 #1a153022}
 .btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-family:"Cubic11",monospace;font-size:16px;padding:9px 16px;color:#1a1530;background:var(--accent);text-decoration:none;
   box-shadow:0 -3px 0 0 #1a1530,0 3px 0 0 #1a1530,-3px 0 0 0 #1a1530,3px 0 0 0 #1a1530,inset 0 -4px 0 0 #00000033;transition:transform .08s}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
-.btn.ghost{background:#2b2660;color:var(--ink);box-shadow:0 -3px 0 0 #0a0820,0 3px 0 0 #0a0820,-3px 0 0 0 #0a0820,3px 0 0 0 #0a0820,inset 0 -4px 0 0 #00000044}
+.btn.ghost{background:#ece8ff;color:#1a1530;box-shadow:0 -3px 0 0 #1a1530,0 3px 0 0 #1a1530,-3px 0 0 0 #1a1530,3px 0 0 0 #1a1530,inset 0 -4px 0 0 #00000018}
 .btn svg{width:16px;height:16px;shape-rendering:crispEdges}
 
 /* hero */
-.hero{position:relative;height:min(78vh,640px);min-height:440px;overflow:hidden;border-bottom:6px solid #000}
+.hero{position:relative;background:#0e0c22;color:#fff4dc;height:min(78vh,640px);min-height:440px;overflow:hidden;border-bottom:6px solid #000}
 .hero iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,#0e0c2299 0%,#0e0c2222 35%,#0e0c22dd 82%,var(--bg) 100%)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,#0e0c2299 0%,#0e0c2222 35%,#0e0c22cc 78%,#0e0c22f2 100%)}
 .hero .in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:48px}
 .hero h1{font-size:clamp(34px,6vw,64px);line-height:1.05;text-shadow:4px 4px 0 #000000aa}
 .hero h1 small{display:block;font-size:.42em;color:var(--accent);margin-top:10px}
 .hero p{max-width:640px;margin:16px 0 22px;font-size:17px;color:#f2ecff;text-shadow:2px 2px 0 #0008}
+.hero .btn.ghost{background:#2b2660;color:#fff4dc}
 .hero .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.hero .now{font-size:13px;color:var(--dim);margin-left:4px}
+.hero .now{font-size:13px;color:#cfc8ea;margin-left:4px}
 .hero .switch{position:absolute;right:20px;top:18px;display:flex;gap:6px}
 .hero .switch button{width:14px;height:14px;border:0;background:#ffffff44;cursor:pointer}
 .hero .switch button.on{background:var(--accent)}
@@ -45,7 +45,7 @@ img{image-rendering:auto}
 /* features */
 .feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:44px 0 10px}
 .feat{padding:16px 18px}
-.feat b{display:block;font-family:"Cubic11",monospace;font-size:17px;color:var(--accent);margin-bottom:4px;font-weight:normal}
+.feat b{display:block;font-family:"Cubic11",monospace;font-size:17px;color:var(--pink);margin-bottom:4px;font-weight:normal}
 .feat span{color:var(--dim);font-size:14px}
 
 /* gallery */
@@ -53,12 +53,12 @@ h2{font-family:"Cubic11",monospace;font-weight:normal;font-size:30px;margin:56px
 h2 em{font-style:normal;color:var(--pink)}
 .sub{color:var(--dim);margin-bottom:18px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
-.chip{font-family:"Cubic11",monospace;font-size:15px;padding:5px 12px;border:0;cursor:pointer;background:#231f52;color:var(--dim);box-shadow:inset 0 0 0 2px #3a3480}
-.chip.on{background:var(--pink);color:#2a1030;box-shadow:inset 0 0 0 2px #2a1030}
+.chip{font-family:"Cubic11",monospace;font-size:15px;padding:5px 12px;border:0;cursor:pointer;background:var(--soft);color:#3d3760;box-shadow:inset 0 0 0 2px #cfc8ea}
+.chip.on{background:var(--pink);color:#fff;box-shadow:inset 0 0 0 2px #1a1530}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:30px}
 .card{display:flex;flex-direction:column;transition:transform .15s}
 .card:hover{transform:translateY(-4px)}
-.card .shot{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000;cursor:pointer}
+.card .shot{position:relative;border-bottom:3px solid var(--edge);aspect-ratio:16/9;overflow:hidden;background:#000;cursor:pointer}
 .card .shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
 .card:hover .shot img{transform:scale(1.04)}
 .card .shot .play{position:absolute;inset:auto 10px 10px auto;font-family:"Cubic11",monospace;font-size:13px;background:#000000aa;color:#fff;padding:3px 8px;opacity:0;transition:opacity .2s}
@@ -67,28 +67,29 @@ h2 em{font-style:normal;color:var(--pink)}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-family:"Cubic11",monospace;font-weight:normal;font-size:22px;line-height:1.2}
 .card h3 small{display:block;font-size:14px;color:var(--dim);margin-top:2px}
-.card p{font-size:14px;color:#d9d2f0}
+.card p{font-size:14px;color:#3a3555}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags i{font-style:normal;font-size:12px;padding:1px 7px;background:#2a2560;color:var(--dim)}
+.tags i{font-style:normal;font-size:12px;padding:1px 7px;background:var(--soft);color:#4a4570}
 .opts{font-size:13px;color:var(--dim)}
 .opts b{color:var(--ink);font-weight:600}
 .card .act{display:flex;gap:12px;align-items:center;margin-top:auto;padding-top:8px;flex-wrap:wrap}
 .card .size{font-size:12px;color:var(--dim);margin-left:auto}
 
 /* install */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
-.step{padding:20px 22px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.step{padding:20px 22px;background:#fbfaff}
 .step h3{font-family:"Cubic11",monospace;font-weight:normal;font-size:21px;margin-bottom:8px}
 .step h3 .badge{font-size:12px;background:var(--mint);color:#06281e;padding:1px 7px;margin-left:8px;vertical-align:middle}
-.step ol{padding-left:20px;color:#ddd6f2;font-size:15px}
+.step ol{padding-left:20px;color:#2c2748;font-size:15px}
 .step li{margin:4px 0}
-.step code{background:#0b0a1c;padding:1px 6px;font-size:13px;color:var(--accent)}
+.step code{background:var(--soft);padding:1px 6px;font-size:13px;color:#b0337a;word-break:break-all}
 .faq{margin-top:26px;display:grid;gap:12px}
 .faq details{padding:12px 18px}
 .faq summary{cursor:pointer;font-weight:600}
 .faq p{color:var(--dim);font-size:14px;margin-top:6px}
 footer{margin:70px 0 0;padding:30px 0 40px;border-top:3px solid var(--edge);color:var(--dim);font-size:13px}
-footer a{color:var(--accent)}
+footer a{color:var(--pink)}
+footer .btn{margin-bottom:14px}
 
 /* modal */
 .modal{position:fixed;inset:0;background:#05040fee;display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
@@ -97,9 +98,16 @@ footer a{color:var(--accent)}
 .modal .frame{position:relative;aspect-ratio:16/9;background:#000;box-shadow:0 0 0 4px var(--edge),0 0 0 8px #000}
 .modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .modal .bar{display:flex;align-items:center;gap:14px;margin-top:18px;flex-wrap:wrap}
-.modal .bar .t{font-family:"Cubic11",monospace;font-size:20px;margin-right:auto}
-.modal .hint{font-size:13px;color:var(--dim);margin-top:10px}
+.modal .bar .t{font-family:"Cubic11",monospace;font-size:20px;margin-right:auto;color:#fff}
+.modal .hint{font-size:13px;color:#c9c3e6;margin-top:10px}
+.modal .hint a{color:var(--accent);cursor:pointer}
+#install{z-index:60;align-items:flex-start;overflow:auto;padding:4vh 20px}
+#install .ibox{width:min(1080px,100%);padding:28px 32px 30px;position:relative}
+#install h2{margin:0 0 4px}
+#install .x{position:absolute;right:18px;top:18px}
+@media (max-width:760px){.steps{grid-template-columns:1fr}#install .ibox{padding:22px 18px}}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.hero p{font-size:15px}}
+body.lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.card,.card .shot img,.btn{transition:none}}
 </style>
 </head>
@@ -114,7 +122,7 @@ footer a{color:var(--accent)}
     <p>9 款手工調整的像素風 Windows 動態桌布：會即時顯示你正在聽的歌和專輯封面，下雨、下雪、煙火、時段都能自己調。免費下載。</p>
     <div class="row">
       <a class="btn" href="#gallery">挑一款下載 ▼</a>
-      <a class="btn ghost" href="#install">怎麼安裝？</a>
+      <button class="btn ghost" data-open-install>怎麼安裝？</button>
       <span class="now px" id="heroName"></span>
     </div>
   </div>
@@ -130,13 +138,17 @@ footer a{color:var(--accent)}
 
   <section id="gallery">
     <h2>選一個<em>場景</em></h2>
-    <p class="sub">點圖片可以直接在瀏覽器看會動的版本，喜歡再下載。</p>
+    <p class="sub">點圖片可以直接在瀏覽器看會動的版本，喜歡再下載。下載後不知道怎麼用？<a href="#" data-open-install style="color:var(--pink)">看安裝方式</a></p>
     <div class="filters" id="filters" role="toolbar" aria-label="篩選"></div>
     <div class="grid" id="grid"></div>
   </section>
 
-  <section id="install">
-    <h2>安裝<em>方式</em></h2>
+</main>
+
+<div class="modal" id="install" role="dialog" aria-modal="true" aria-labelledby="iTitle">
+  <div class="ibox pbox">
+    <button class="btn ghost x" data-close-install>關閉 ✕</button>
+    <h2 id="iTitle">安裝<em>方式</em></h2>
     <p class="sub">下載的 zip 兩種軟體都能用，選一個就好。</p>
     <div class="steps">
       <div class="step pbox">
@@ -165,8 +177,8 @@ footer a{color:var(--accent)}
       <details class="pbox"><summary>可以拿去用在別的地方嗎？</summary>
         <p>個人使用沒問題。字型是俐方體 11 號（Cubic 11），採 SIL OFL 1.1 授權，授權文件已附在每個 zip 裡。</p></details>
     </div>
-  </section>
-</main>
+  </div>
+</div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
   <div class="box">
@@ -177,11 +189,12 @@ footer a{color:var(--accent)}
       <a class="btn ghost" id="mFull" href="#" target="_blank" rel="noopener">全螢幕開啟</a>
       <button class="btn ghost" id="mClose">關閉 ✕</button>
     </div>
-    <p class="hint">預覽中的歌曲是示範資料；套用成桌布後會顯示你電腦正在播放的音樂。</p>
+    <p class="hint">預覽中的歌曲是示範資料；套用成桌布後會顯示你電腦正在播放的音樂。<a data-open-install>安裝方式</a></p>
   </div>
 </div>
 
 <footer class="wrap">
+  <button class="btn ghost" data-open-install>安裝方式</button>
   <p>像素動態桌布 · Pixel Live Wallpapers — 適用 Windows 10 / 11 的 Lively Wallpaper 與 Wallpaper Engine。</p>
   <p>字型：<a href="https://github.com/ACh-K/Cubic-11" target="_blank" rel="noopener">俐方體 11 號 Cubic 11</a>（<a href="OFL-Cubic11.txt">SIL OFL 1.1</a>）</p>
 </footer>
@@ -259,11 +272,16 @@ renderFilters();renderGrid();
 let lastFocus=null;
 function openModal(id){const w=W.find(x=>x.id===id);if(!w)return;lastFocus=document.activeElement;
   $('mTitle').textContent=`${w.zh} · ${w.en}`;$('mFrame').src=live(w)+'?demo';$('mDl').href=`downloads/${w.id}.zip`;$('mDl').setAttribute('download',w.dl);
-  $('mDl').innerHTML=dlIcon+'下載 '+SIZES[w.id];$('mFull').href=live(w)+'?demo';$('modal').classList.add('open');document.body.style.overflow='hidden';$('mClose').focus();
+  $('mDl').innerHTML=dlIcon+'下載 '+SIZES[w.id];$('mFull').href=live(w)+'?demo';$('modal').classList.add('open');document.body.classList.add('lock');$('mClose').focus();
   $('heroFrame').src='about:blank'}
-function closeModal(){$('modal').classList.remove('open');$('mFrame').src='about:blank';document.body.style.overflow='';setHero(heroIdx);if(lastFocus)lastFocus.focus()}
+function closeModal(){$('modal').classList.remove('open');$('mFrame').src='about:blank';document.body.classList.remove('lock');setHero(heroIdx);if(lastFocus)lastFocus.focus()}
 $('mClose').onclick=closeModal;$('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&$('modal').classList.contains('open'))closeModal()});
+addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('install').classList.contains('open'))closeInstall();else if($('modal').classList.contains('open'))closeModal()});
+let instFocus=null;
+function openInstall(){instFocus=document.activeElement;$('install').classList.add('open');document.body.classList.add('lock');$('install').scrollTop=0;$('install').querySelector('[data-close-install]').focus()}
+function closeInstall(){$('install').classList.remove('open');if(!$('modal').classList.contains('open'))document.body.classList.remove('lock');if(instFocus)instFocus.focus()}
+document.addEventListener('click',e=>{if(e.target.closest('[data-open-install]')){e.preventDefault();openInstall()}else if(e.target.closest('[data-close-install]')||e.target.id==='install')closeInstall()});
+if(location.hash==='#install')openInstall();
 
 // hero: a live wallpaper running behind the title, rotating every 25s
 const HERO=['KyotoStreets','LanternSquare','AuroraCabins','VeniceLagoon','RiversideCafe','LakeBled'];
