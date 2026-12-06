@@ -10,17 +10,17 @@
 <meta property="og:image" content="previews/KyotoStreets.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%231b1838'/%3E%3Crect x='1' y='1' width='2' height='2' fill='%23ffc460'/%3E%3Crect x='0' y='6' width='8' height='2' fill='%23ff9ab8'/%3E%3Crect x='4' y='3' width='3' height='3' fill='%237ff0c8'/%3E%3C/svg%3E">
 <style>
-:root{--bg:#ffffff;--card:#ffffff;--edge:#1a1530;--ink:#1a1530;--dim:#625c7e;--accent:#ffc460;--pink:#e0457b;--mint:#7ff0c8;--soft:#f3f0fb;--px:3px}
+:root{--bg:#f5efe4;--card:#fffdf8;--edge:#2a2550;--ink:#1f1a3a;--dim:#6a6280;--accent:#ffc460;--pink:#d6406f;--mint:#7ff0c8;--soft:#efe8f6;--night:#0e0c22;--px:3px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.6}
+body{background-color:var(--bg);background-image:radial-gradient(#e6dccb 1px,transparent 1.5px);background-size:18px 18px;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.6}
 .px{font-family:"Cubic11",monospace;letter-spacing:.02em}
 a{color:inherit}
 img{image-rendering:auto}
 .wrap{max-width:1200px;margin:0 auto;padding:0 20px}
 
 /* pixel box */
-.pbox{background:var(--card);color:var(--ink);box-shadow:0 calc(var(--px)*-1) 0 0 var(--edge),0 var(--px) 0 0 var(--edge),calc(var(--px)*-1) 0 0 0 var(--edge),var(--px) 0 0 0 var(--edge),0 calc(var(--px)*2) 0 0 #1a153022}
+.pbox{background:var(--card);color:var(--ink);box-shadow:0 calc(var(--px)*-1) 0 0 var(--edge),0 var(--px) 0 0 var(--edge),calc(var(--px)*-1) 0 0 0 var(--edge),var(--px) 0 0 0 var(--edge),0 calc(var(--px)*2) 0 0 #2a255026,0 calc(var(--px)*4) 14px 0 #2a25500f}
 .btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-family:"Cubic11",monospace;font-size:16px;padding:9px 16px;color:#1a1530;background:var(--accent);text-decoration:none;
   box-shadow:0 -3px 0 0 #1a1530,0 3px 0 0 #1a1530,-3px 0 0 0 #1a1530,3px 0 0 0 #1a1530,inset 0 -4px 0 0 #00000033;transition:transform .08s}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
@@ -28,7 +28,10 @@ img{image-rendering:auto}
 .btn svg{width:16px;height:16px;shape-rendering:crispEdges}
 
 /* hero */
-.hero{position:relative;background:#0e0c22;color:#fff4dc;height:min(78vh,640px);min-height:440px;overflow:hidden;border-bottom:6px solid #000}
+.hero{position:relative;background:#0e0c22;color:#fff4dc;height:min(78vh,640px);min-height:440px;overflow:hidden;}
+.dither{height:24px;background-repeat:repeat-x;background-size:24px 24px;image-rendering:pixelated}
+.dither.down{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%278%27%20height%3D%278%27%20shape-rendering%3D%27crispEdges%27%20fill%3D%27%230e0c22%27%3E%3Crect%20x%3D%270%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3C/svg%3E")}
+.dither.up{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%278%27%20height%3D%278%27%20shape-rendering%3D%27crispEdges%27%20fill%3D%27%230e0c22%27%3E%3Crect%20x%3D%270%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%277%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%276%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%275%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%274%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%273%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%271%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%273%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%275%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%277%27%20y%3D%272%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%270%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%274%27%20y%3D%271%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%272%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3Crect%20x%3D%276%27%20y%3D%270%27%20width%3D%271%27%20height%3D%271%27/%3E%3C/svg%3E")}
 .hero iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,#0e0c2299 0%,#0e0c2222 35%,#0e0c22cc 78%,#0e0c22f2 100%)}
 .hero .in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:48px}
@@ -43,7 +46,7 @@ img{image-rendering:auto}
 .hero .switch button.on{background:var(--accent)}
 
 /* features */
-.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:44px 0 10px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin:30px 0 10px}
 .feat{padding:16px 18px}
 .feat b{display:block;font-family:"Cubic11",monospace;font-size:17px;color:var(--pink);margin-bottom:4px;font-weight:normal}
 .feat span{color:var(--dim);font-size:14px}
@@ -73,11 +76,13 @@ h2 em{font-style:normal;color:var(--pink)}
 .opts{font-size:13px;color:var(--dim)}
 .opts b{color:var(--ink);font-weight:600}
 .card .act{display:flex;gap:12px;align-items:center;margin-top:auto;padding-top:8px;flex-wrap:wrap}
-.card .size{font-size:12px;color:var(--dim);margin-left:auto}
+.card .size{font-size:12px;color:var(--dim);margin-left:auto;text-align:right;display:flex;flex-direction:column;gap:2px}
+.howto{font-size:12px;color:var(--pink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.modal .bar .howto{color:var(--accent);font-size:14px}
 
 /* install */
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.step{padding:20px 22px;background:#fbfaff}
+.step{padding:20px 22px;background:#fffdf8}
 .step h3{font-family:"Cubic11",monospace;font-weight:normal;font-size:21px;margin-bottom:8px}
 .step h3 .badge{font-size:12px;background:var(--mint);color:#06281e;padding:1px 7px;margin-left:8px;vertical-align:middle}
 .step ol{padding-left:20px;color:#2c2748;font-size:15px}
@@ -87,9 +92,10 @@ h2 em{font-style:normal;color:var(--pink)}
 .faq details{padding:12px 18px}
 .faq summary{cursor:pointer;font-weight:600}
 .faq p{color:var(--dim);font-size:14px;margin-top:6px}
-footer{margin:70px 0 0;padding:30px 0 40px;border-top:3px solid var(--edge);color:var(--dim);font-size:13px}
-footer a{color:var(--pink)}
-footer .btn{margin-bottom:14px}
+footer{margin-top:90px;background:var(--night);color:#cfc8ea;font-size:14px}
+footer .in{padding:34px 20px 48px}
+footer p+p{margin-top:6px}
+footer a{color:var(--accent)}
 
 /* modal */
 .modal{position:fixed;inset:0;background:#05040fee;display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
@@ -102,7 +108,7 @@ footer .btn{margin-bottom:14px}
 .modal .hint{font-size:13px;color:#c9c3e6;margin-top:10px}
 .modal .hint a{color:var(--accent);cursor:pointer}
 #install{z-index:60;align-items:flex-start;overflow:auto;padding:4vh 20px}
-#install .ibox{width:min(1080px,100%);padding:28px 32px 30px;position:relative}
+#install .ibox{width:min(1080px,100%);padding:28px 32px 30px;position:relative;background:var(--bg)}
 #install h2{margin:0 0 4px}
 #install .x{position:absolute;right:18px;top:18px}
 @media (max-width:760px){.steps{grid-template-columns:1fr}#install .ibox{padding:22px 18px}}
@@ -127,6 +133,7 @@ body.lock{overflow:hidden}
     </div>
   </div>
 </header>
+<div class="dither down"></div>
 
 <main class="wrap">
   <section class="feats" aria-label="特色">
@@ -138,7 +145,7 @@ body.lock{overflow:hidden}
 
   <section id="gallery">
     <h2>選一個<em>場景</em></h2>
-    <p class="sub">點圖片可以直接在瀏覽器看會動的版本，喜歡再下載。下載後不知道怎麼用？<a href="#" data-open-install style="color:var(--pink)">看安裝方式</a></p>
+    <p class="sub">點圖片可以直接在瀏覽器看會動的版本，喜歡再下載。下載後不知道怎麼用？<a href="#install" data-open-install style="color:var(--pink)">看安裝方式</a></p>
     <div class="filters" id="filters" role="toolbar" aria-label="篩選"></div>
     <div class="grid" id="grid"></div>
   </section>
@@ -186,17 +193,20 @@ body.lock{overflow:hidden}
     <div class="bar">
       <span class="t" id="mTitle"></span>
       <a class="btn" id="mDl" href="#">下載</a>
+      <a class="howto" href="#install" data-open-install>怎麼安裝？</a>
       <a class="btn ghost" id="mFull" href="#" target="_blank" rel="noopener">全螢幕開啟</a>
       <button class="btn ghost" id="mClose">關閉 ✕</button>
     </div>
-    <p class="hint">預覽中的歌曲是示範資料；套用成桌布後會顯示你電腦正在播放的音樂。<a data-open-install>安裝方式</a></p>
+    <p class="hint">預覽中的歌曲是示範資料；套用成桌布後會顯示你電腦正在播放的音樂。</p>
   </div>
 </div>
 
-<footer class="wrap">
-  <button class="btn ghost" data-open-install>安裝方式</button>
-  <p>像素動態桌布 · Pixel Live Wallpapers — 適用 Windows 10 / 11 的 Lively Wallpaper 與 Wallpaper Engine。</p>
-  <p>字型：<a href="https://github.com/ACh-K/Cubic-11" target="_blank" rel="noopener">俐方體 11 號 Cubic 11</a>（<a href="OFL-Cubic11.txt">SIL OFL 1.1</a>）</p>
+<div class="dither up" style="margin-top:90px"></div>
+<footer style="margin-top:0">
+  <div class="wrap in">
+    <p>像素動態桌布 · Pixel Live Wallpapers — 適用 Windows 10 / 11 的 Lively Wallpaper 與 Wallpaper Engine。</p>
+    <p>字型：<a href="https://github.com/ACh-K/Cubic-11" target="_blank" rel="noopener">俐方體 11 號 Cubic 11</a>（<a href="OFL-Cubic11.txt">SIL OFL 1.1</a>）</p>
+  </div>
 </footer>
 
 <script src="cubic11-font.js"></script>
@@ -259,7 +269,7 @@ function renderGrid(){
       <div class="act">
         <a class="btn" href="downloads/${w.id}.zip" download="${esc(w.dl)}">${dlIcon}下載</a>
         <button class="btn ghost" data-live="${w.id}">▶ 預覽</button>
-        <span class="size">${SIZES[w.id]}</span>
+        <span class="size">${SIZES[w.id]}<a class="howto" href="#install" data-open-install>怎麼安裝？</a></span>
       </div>
     </div>
   </article>`).join('')}
